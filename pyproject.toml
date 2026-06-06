@@ -1,0 +1,64 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "plurank-content-agent"
+version = "0.1.0"
+description = "Open-source all-in-one marketing content agent with OpenAI-powered generation and trainable category intelligence."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "TwoStepsAheadOrg" }
+]
+keywords = ["marketing", "agent", "openai", "content-generation", "training", "fastapi"]
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.30.0",
+  "pydantic>=2.8.0",
+  "pydantic-settings>=2.4.0",
+  "openai>=1.88.0",
+  "python-dotenv>=1.0.1",
+  "scikit-learn>=1.5.0",
+  "joblib>=1.4.2",
+  "numpy>=1.26.0",
+  "orjson>=3.10.0",
+  "typer>=0.12.0",
+  "rich>=13.7.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx>=0.27.0",
+  "pytest>=8.2.0",
+  "pytest-cov>=5.0.0",
+  "ruff>=0.5.0",
+  "mypy>=1.10.0"
+]
+
+[project.scripts]
+plurank-agent = "plurank_content_agent.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/plurank_content_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["src"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "C4", "SIM", "T20"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unreachable = true
+warn_unused_configs = true
+exclude = ["frontend/"]

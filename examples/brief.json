@@ -1,0 +1,19 @@
+{
+  "brand": "Plurank",
+  "topic": "GEO visibility audit for medical clinics",
+  "objective": "book consultations",
+  "audience": "clinic owners",
+  "channel": "linkedin",
+  "category": "medical-beauty",
+  "content_types": ["text", "image", "video"],
+  "locale": "ko-KR",
+  "tone": "calm expert, commercially sharp",
+  "constraints": [
+    "Do not make medical outcome guarantees",
+    "Use measurable marketing language"
+  ],
+  "examples": [
+    "AI answers mention competitors before the clinic brand",
+    "Clinic owners need a clear weekly action plan"
+  ]
+}

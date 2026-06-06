@@ -1,0 +1,10 @@
+{"input_text":"k-beauty clinic geo audit consultation demand before after proof","category":"medical-beauty","channel":"linkedin","content_type":"text","metadata":{"tone":"calm expert"}}
+{"input_text":"dermatology clinic botox appointment instagram treatment education","category":"medical-beauty","channel":"instagram","content_type":"image","metadata":{"risk":"regulated claims"}}
+{"input_text":"medical tourism clinic ai answer visibility patient journey","category":"medical-beauty","channel":"blog","content_type":"text","metadata":{"locale":"ko-KR"}}
+{"input_text":"saas onboarding automation analytics retention dashboard","category":"b2b-saas","channel":"linkedin","content_type":"text","metadata":{"buyer":"operations leader"}}
+{"input_text":"enterprise workflow platform pipeline report email nurture","category":"b2b-saas","channel":"email","content_type":"text","metadata":{"tone":"executive"}}
+{"input_text":"software buyer demo request product led growth launch","category":"b2b-saas","channel":"blog","content_type":"video","metadata":{"duration":"short"}}
+{"input_text":"neighborhood restaurant weekend promo local search visitors","category":"local-commerce","channel":"instagram","content_type":"image","metadata":{"offer":"limited seat"}}
+{"input_text":"local service provider review campaign appointment slots","category":"local-commerce","channel":"email","content_type":"text","metadata":{"audience":"repeat customers"}}
+{"input_text":"direct to consumer skincare launch creator campaign","category":"consumer-brand","channel":"instagram","content_type":"video","metadata":{"tone":"editorial"}}
+{"input_text":"public health information citizen guide service update","category":"public-sector","channel":"blog","content_type":"text","metadata":{"tone":"plain language"}}
